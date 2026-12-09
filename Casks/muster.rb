@@ -1,6 +1,6 @@
 cask "muster" do
-  version "0.1.14,290ae2aac"
-  sha256 "e9b898cb3287d5533573494ae180c60194e0c3fcc0aab154aa1e0ff32f57411d"
+  version "0.1.15,423bcdb97"
+  sha256 "17b36f4f93b1959ae42df4d93ce88738428534f39cb9156703b66182afef48a8"
 
   url "https://github.com/coderhs/muster/releases/download/v#{version.csv.first}/Muster-#{version.csv.second}-macos-arm64.zip"
   name "Muster"
